@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import Header from "../components/Header";
-import Footer from "../components/Footer";
 import heroImage from "../assets/forest-cafe-hero.png";
 
 import { features } from "../data/SiteData";
@@ -93,10 +92,7 @@ export default function HomePage(): JSX.Element {
             </div>
           </div>
         </section>
-
       </main>
-
-      <Footer />
     </div>
   );
 }
