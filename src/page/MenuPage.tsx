@@ -1,4 +1,3 @@
-import Footer from "../components/Footer";
 import Header from "../components/Header";
 import { menuImages, menuItems } from "../data/SiteData";
 import type { JSX } from "react";
@@ -74,8 +73,6 @@ export default function MenuPage(): JSX.Element {
           ))}
         </div>
       </main>
-
-      <Footer />
     </div>
   );
 }
